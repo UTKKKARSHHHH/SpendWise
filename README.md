@@ -3,7 +3,7 @@
 "Save For Your Future Plans !!"  
 Designed and maintained by Utkarsh Raj.
 
-SpendWise is a personal finance and expense tracking Android app built entirely with Jetpack Compose and Kotlin. It focuses on cycle-based budget forecasting, multi-wallet ledger tracking, voice logging, and quick credit bookkeeping (Khata) with minimal manual overhead.
+SpendWise is a personal finance and expense tracking Android app built entirely with Jetpack Compose and Kotlin. It focuses on cycle-based budget forecasting, multi-wallet ledger tracking, voice logging, and quick credit bookkeeping with minimal manual overhead.
 
 ---
 
